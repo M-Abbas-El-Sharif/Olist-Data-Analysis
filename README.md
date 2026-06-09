@@ -117,31 +117,19 @@ Olist-Data-Analysis/
 
 The Power BI dashboard (`dashboards/Dashbord.pbix`) includes:
 
-### Pages
-1. **Overview**
-   - Total orders, revenue, average order value
-   - Order status distribution
-   - Top categories and sellers
+### Executive Overview Page
+- **KPI Cards**: 
+  - Total Sales (R$ 13.04M)
+  - Total Orders (95K)
+  - Total Customers (92K)
+  - Average Order Value (AOV: R$ 137)
+  - Average Rating (4.08/5.0)
 
-2. **Customer Analysis**
-   - Orders by state (geographic heatmap)
-   - Customer acquisition trends
-   - Repeat customer analysis
-
-3. **Product Performance**
-   - Top/bottom performing categories
-   - Price vs. sales correlation
-   - Product review scores
-
-4. **Sales Trends**
-   - Monthly revenue progression
-   - Seasonal patterns
-   - Year-over-year comparisons
-
-5. **Logistics Insights**
-   - Delivery time performance
-   - Shipping cost analysis
-   - On-time delivery %
+- **Visualizations**:
+  - **Top Cities by Orders**: São Paulo leads with significant order volume
+  - **Top Product Categories**: Health & Beauty, Watches & Gifts, Bed & Bath dominate
+  - **Total Orders by Month and Year**: Time-series showing growth trend across 2016-2018
+  - **Total Sales by Day**: Daily order distribution (Tuesday peaks)
 
 ---
 
